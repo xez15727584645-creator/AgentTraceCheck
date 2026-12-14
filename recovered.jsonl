@@ -1,0 +1,3 @@
+{"tool":"best_under","args":{"score":"accuracy","cost":"latency_ms","limit":20},"status":"error","ms":30}
+{"tool":"best_under","args":{"score":"accuracy","cost":"latency_ms","limit":20},"status":"ok","ms":20}
+{"tool":"compare_runs","args":{"baseline":"base","candidate":"lite"},"status":"ok","ms":10}

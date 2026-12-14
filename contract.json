@@ -1,0 +1,8 @@
+{
+  "max_retries": 1,
+  "max_ms": 1000,
+  "steps": [
+    {"tool":"best_under","args":{"score":"accuracy","cost":"latency_ms","limit":20}},
+    {"tool":"compare_runs","args":{"baseline":"base","candidate":"lite"}}
+  ]
+}
